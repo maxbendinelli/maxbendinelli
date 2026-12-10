@@ -25,6 +25,6 @@ Fuera de la corte y del aula me la paso en el taller y en el rack:
 - **Homelab** — Proxmox y modelos de lenguaje locales en un server con dos RTX 3090.
 
 ## Formación
-Ingeniería (UAI) · Maestría en Seguridad de la Información (UBA) · ENCE
+Ingeniería en sistemas informaticos · Maestría en Seguridad de la Información (UBA) 
 
 Contacto: maximiliano.bendinelli@gmail.com
