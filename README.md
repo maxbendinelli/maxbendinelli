@@ -4,7 +4,7 @@ Perito Informático del Cuerpo de Peritos Anticorrupción de la CSJN y docente d
 
 Acá publico herramientas que salen del trabajo pericial, de la docencia y de cosas que me gusta armar.
 
-## Forensia digital
+## Analsis Forense 
 - **NTFSForParser** — framework educativo en Python para analizar FAT32, NTFS y Ext4 a nivel de estructuras, y recuperar datos desde imágenes de disco.
 
 ## MCP servers para trámites y justicia en Argentina
@@ -16,13 +16,12 @@ Acá publico herramientas que salen del trabajo pericial, de la docencia y de co
 - **obsidian-secret-manager** — secretos y claves SSH dentro de Obsidian.
 
 ## Por gusto
-Fuera de la corte y del aula me la paso en el taller y en el rack:
+Fuera de la corte y del aula :
 
 - **Electrónica automotriz** — diagnóstico y banco de ECUs, y restauración de autos clásicos.
 - **RFID/NFC** — Proxmark3 y Chameleon Ultra.
-- **Radioaficionado** — Yaesu FT-991A y FTX-1.
-- **Impresión 3D** — Marlin, calibración y G-code.
-- **Homelab** — Proxmox y modelos de lenguaje locales en un server con dos RTX 3090.
+- **Impresión 3D** — Marlin
+
 
 ## Formación
 Ingeniería en sistemas informaticos · Maestría en Seguridad de la Información (UBA) 
