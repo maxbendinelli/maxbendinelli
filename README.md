@@ -1,6 +1,6 @@
 # Maximiliano Bendinelli
 
-Perito Informático del Cuerpo de Peritos Anticorrupción de la CSJN y docente de Forensia Digital y Cibercrimen en UBA, UFASTA y UNQ. Más de 25 años en seguridad informática.
+Perito Informático del Cuerpo de Peritos Anticorrupción de la CSJN y docente de Informatica Forense en UBA, UFASTA y UNQ. Más de 25 años en seguridad informática.
 
 Acá publico herramientas que salen del trabajo pericial, de la docencia y de cosas que me gusta armar.
 
